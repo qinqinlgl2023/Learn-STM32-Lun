@@ -1,6 +1,6 @@
 # L3 · 逐行注释版：把一行代码拆成英文单词来看
 
-> 配套 [L3-维修区.md](<D:/dfy-pro/stm32/lessons/L3-维修区.md>)，这份专门讲**代码**。
+> 配套 [L03-例程9-GPIO输出与点灯.md](L03-例程9-GPIO输出与点灯.md)，这份专门讲**代码**。
 > 目标：以后看到 `HAL_GPIO_WritePin`，你不查也能拆成 `HAL` + `GPIO` + `Write` + `Pin`，并且推出语义（是写电平，不是读）。
 > 依据：野火 [9] 例程 `Core/Src/gpio.c` 的实际生成代码，以及 `Drivers/.../stm32f1xx_hal_gpio.h` 中的函数原型与宏定义。
 
